@@ -1,15 +1,12 @@
 
----
 
-````markdown
-# FraudDetectionAnalytics
+FraudDetectionAnalytics
 
 An interactive, end-to-end analytics and prediction tool for detecting fraudulent transactions using machine learning.  
 Built as part of the BNP Hackathon.
 
 ---
-
-## 🔍 Overview
+ 🔍 Overview
 
 FraudDetectionAnalytics provides:
 
@@ -20,7 +17,7 @@ FraudDetectionAnalytics provides:
 
 ---
 
-## 📁 Project Structure
+📁 Project Structure
 
 ```text
 FraudDetectionAnalytics/
